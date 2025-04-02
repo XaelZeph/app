@@ -48,9 +48,6 @@ video {
 }
 
 .tribute_name {
-  background: white;
-  border: 1px solid black;
-  
   display: flex;
   width: 215px;
   height: 48px;
@@ -58,7 +55,7 @@ video {
   align-items: flex-start;
   gap: 10px;
   flex-shrink: 0;
-  background: #95D7EA;
+  background: #D5F4FD;
   
   border-top: 1px solid #000000;
   border-right: 1px solid #000000;
@@ -103,9 +100,41 @@ video {
 
 .box {
   display: flex;
-  width: 438px;
-  height: 500px;
-  min-height: 100px;
-  max-height: 500px;
-  flex-shrink: 2;
+  height: 100%;
+  flex-shrink: 3;
+}
+
+.chat_box_and_emote {
+  display: flex;
+  width: 440px;
+  height: 159px;
+  align-items: flex-end;
+  align-content: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.chat_box {
+  height: 159px;
+  flex: 1 0 0;
+  
+  display: flex;
+  width: 215px;
+  height: 48px;
+  padding: 10px;
+  align-items: flex-start;
+  gap: 10px;
+  flex-shrink: 0;
+  background: #95D7EA;
+  
+  border-top: 1px solid #000000;
+  border-right: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  border-left: 10px solid #FF9292;
+  background: #FFFFFF;
+  
+  font-weight: bold;
+  
+  display: flex;
 }
