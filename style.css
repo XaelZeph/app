@@ -100,3 +100,12 @@ video {
   font-weight: bold;
   color: white;
 }
+
+.box {
+  display: flex;
+  width: 438px;
+  height: 500px;
+  min-height: 100px;
+  max-height: 500px;
+  flex-shrink: 2;
+}
