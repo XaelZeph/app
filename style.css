@@ -31,14 +31,14 @@ video {
   background-image: url("https://i.pinimg.com/736x/60/69/8a/60698a8faeaa4152999b5714f288d568.jpg");
   background-size: contain;
   background-repeat: no-repeat;
-  background-position: center 40%;
+  background-position: center 80px;
   
   width: 430px;
   height: 932px;
-  padding: 90px 0px 60px 0px;
+  padding: 60px 0px 60px 0px;
   align-items: flex-start;
   align-content: flex-start;
-  gap: 8px 30px;
+  gap: 13px 30px;
   flex-wrap: wrap;
 }
 
@@ -132,6 +132,7 @@ video {
   border-bottom: 1px solid #000000;
   border-left: 10px solid #FF9292;
   background: #D5F4FD;
+  opacity: 75%;
   
   font-weight: bold;
   
@@ -140,12 +141,11 @@ video {
 
 .emote {
   border-radius: 15px;
-  width: 89px;
-  height: 92px;
+  width: 75px;
+  height: 75px;
   flex-shrink: 0;
   background: #FFAEBF;
   
-  background-image: url("https://preview.redd.it/ive-been-making-free-emotes-for-everyday-of-worlds-sylas-v0-bi6hhpo63qvd1.png?auto=webp&s=6d62cc296d9a7ad4872dc5dcd94d6c6fdb4ea625");
   background-size: contain;
 }
 
