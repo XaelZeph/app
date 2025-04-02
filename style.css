@@ -31,7 +31,7 @@ video {
   background-image: url("https://i.pinimg.com/736x/60/69/8a/60698a8faeaa4152999b5714f288d568.jpg");
   background-size: contain;
   background-repeat: no-repeat;
-  background-position: center 80px;
+  background-position: center center;
   
 
 
@@ -163,9 +163,8 @@ video {
 
 .chat_input {
   height: 53px;
+  min-width: 200px;
   flex: 1 0 0;
-  
-  min-width: 362;
   
   border-radius: 29px;
   border: 1px solid black;
