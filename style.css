@@ -25,7 +25,37 @@ video {
 }
 
 .flex_container {
+  padding: 70px 0px 60px 0px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+}
+
+.header {
+  padding: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: horizontal;
+  gap: 30px;
+}
+
+.text_frame {
+  background: white;
+  border: 1px solid black;
+  
+  display: flex;
+  
+  width: 14.5625rem;
+  max-width: 20rem;
+  max-height: 50px;
+  padding: 0.625rem 3.125rem 0.3125rem 0.9375rem;
+  align-items: center;
+  flex-shrink: 0;
+  
+  border-top: 1px solid #000000;
+  border-right: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  border-left: 10px solid #000000;
+  background: #FFFFFF;
+  
+  font-weight: bold;
 }
