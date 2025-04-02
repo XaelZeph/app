@@ -29,7 +29,7 @@ video {
   /* add image here or smth ugh */
   background-image: url("https://cdn.glitch.com/a9975ea6-8949-4bab-addb-8a95021dc2da%2Fillustration.svg?v=1618177344016");
   background-size: contain;
-  background-repeat: no-repeat;
+  /* background-repeat: no-repeat; */
   
   width: 440px;
   height: 932px;
@@ -41,7 +41,7 @@ video {
 }
 
 .header {
-  padding: 0px 0px 0px 0px;
+  padding: 0px 0px 500px 0px;
   display: flex;
   flex-direction: horizontal;
   gap: 30px;
