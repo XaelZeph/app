@@ -120,7 +120,7 @@ video {
 }
 
 .chat_box {
-  border-radius: 15px;
+  border-radius: 10px;
   height: 159px;
   flex: 1 0 0;
   
@@ -130,14 +130,15 @@ video {
   align-items: flex-end;
   gap: 0px;
   
-  border-top: 1px solid #000000;
-  border-right: 1px solid #000000;
+  border-top: 0px solid #000000;
+  border-right: 0px solid #000000;
   border-bottom: 1px solid #000000;
-  border-left: 10px solid #FF9292;
+  border-left: 2px solid #FF9292;
   background: #D5F4FD;
-  opacity: 75%;
+  opacity: 100%;
   
-  font-weight: bold;
+  background: -webkit-gradient(linear, center bottom, center top, color-stop(35%,#D5F4FD), color-stop(100%,rgba(255,255,255,0)));
+
   
   display: flex;
 }
