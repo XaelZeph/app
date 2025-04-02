@@ -27,12 +27,19 @@ video {
 .flex_container {
   padding: 70px 0px 60px 0px;
   display: flex;
-  flex-direction: column;
   gap: 8px;
   /* add image here or smth ugh */
   background-image: url("https://cdn.glitch.com/a9975ea6-8949-4bab-addb-8a95021dc2da%2Fillustration.svg?v=1618177344016");
   background-size: contain;
   background-repeat: no-repeat;
+  
+  width: 440px;
+  height: 932px;
+  padding: 70px 0px 60px 0px;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 8px 30px;
+  flex-wrap: wrap;
 }
 
 .header {
@@ -42,34 +49,37 @@ video {
   gap: 30px;
 }
 
-.preview_box {
-  background: #95D7EA;
-  height: 195px;
-  width: 320px;
-  
-  padding-top: 95px;
-  
-  display: flex;
-}
-
-.text_frame {
+.tribute_name {
   background: white;
   border: 1px solid black;
   
   display: flex;
-  
-  width: 14.5625rem;
-  max-width: 20rem;
-  max-height: 50px;
-  padding: 0.625rem 3.125rem 0.3125rem 0.9375rem;
-  align-items: center;
+  width: 215px;
+  height: 48px;
+  padding: 10px;
+  align-items: flex-start;
+  gap: 10px;
   flex-shrink: 0;
+  background: #95D7EA;
   
   border-top: 1px solid #000000;
   border-right: 1px solid #000000;
   border-bottom: 1px solid #000000;
-  border-left: 10px solid #000000;
+  border-left: 10px solid #FF9292;
   background: #FFFFFF;
+  
+  font-weight: bold;
+  
+  display: flex;
+}
+
+.live_count {
+  background: white;
+  border: 1px solid black;
+  
+  width: 68px;
+  height: 48px;
+  flex-shrink: 0;
   
   font-weight: bold;
 }
