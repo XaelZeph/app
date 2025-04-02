@@ -116,6 +116,7 @@ video {
   gap: 10px;
   flex-shrink: 0;
   flex-wrap: wrap;
+  
 }
 
 .chat_box {
@@ -125,8 +126,9 @@ video {
   
   display: flex;
   padding: 10px;
+  padding-bottom: 0px;
   align-items: flex-end;
-  gap: 10px;
+  gap: 0px;
   
   border-top: 1px solid #000000;
   border-right: 1px solid #000000;
@@ -160,9 +162,14 @@ video {
 }
 
 h4 {
-    display:inline;
+  display:inline;
 }
 h4:after {
-    content:"\a";
-    white-space: pre;
+  content:"\a";
+  white-space: pre;
+}
+
+ul {
+  padding: 0;
+  list-style-type: none;
 }
