@@ -24,13 +24,6 @@ video {
   max-width: 100%;
 }
 
-.iphone_top_box {
-  background: black;
-  width: 430px;
-  height: 70px;
-  flex-shrink: 0;
-}
-
 .flex_container {
   display: flex;
   /* add image here or smth ugh */
@@ -38,10 +31,11 @@ video {
   background-image: url("https://external-preview.redd.it/EevRns4GcDK1oxHTKgaNLCZ3R0b-jH75zrDs8ZAgm8U.jpg?auto=webp&s=9f8ae45dcfac2f42fd51f380df42a82f5c5f560b");
   background-size: contain;
   background-repeat: no-repeat;
+  background-position: center;
   
   width: 430px;
-  height: 862px;
-  padding: 0px 0px 60px 0px;
+  height: 932px;
+  padding: 120px 0px 60px 0px;
   align-items: flex-start;
   align-content: flex-start;
   gap: 8px 30px;
@@ -107,8 +101,8 @@ video {
 }
 
 .box {
-  width: 430px;
-  flex: 1 0 0;
+  display: flex;
+  height: 500px;
   flex-shrink: 10;
 }
 
