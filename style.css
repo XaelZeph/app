@@ -24,6 +24,7 @@ video {
   max-width: 100%;
 }
 
+
 .flex_container {
   display: flex;
   /* add image here or smth ugh */
@@ -86,7 +87,8 @@ video {
   color: white;
 }
 
-.button {
+button,
+input {
   border-radius: 15px;
   background: grey;
   border: 1px solid black;
@@ -99,6 +101,7 @@ video {
   
   font-weight: bold;
   color: white;
+  transition: 500ms;
 }
 
 .box {
@@ -182,4 +185,8 @@ h4:after {
 ul {
   padding: 0;
   list-style-type: none;
+}
+
+.dipped {
+  transform: translateY(5px);
 }
