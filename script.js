@@ -9,3 +9,16 @@ if (btn) { // Detect clicks on the button
   };
 }
 
+const home_btn = document.querySelector("home_tab");
+if (home_btn) {
+  home_btn.onclick = function() {
+    window.location.href = "index.html";
+  }
+}
+
+const live_btn = document.querySelector("live_tab");
+if (live_btn) {
+  live_btn.onclick = function() {
+    window.location.href = "live_view.html";
+  }
+}
