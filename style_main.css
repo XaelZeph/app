@@ -1,0 +1,42 @@
+/* default to border-box */
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+/* adjust typography defaults */
+body {
+  margin: 1rem;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* images and videos max out at full width */
+img,
+video {
+  height: auto;
+  max-width: 100%;
+}
+
+
+.flex_container {
+  display: flex;
+  /* add image here or smth ugh */
+  background: black;
+  background-image: url("https://i.pinimg.com/736x/60/69/8a/60698a8faeaa4152999b5714f288d568.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  
+
+
+  padding: 60px 0px 60px 0px;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 13px 30px;
+  flex-wrap: wrap;
+}
