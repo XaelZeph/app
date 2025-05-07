@@ -171,7 +171,8 @@ video {
   justify-content: center;
   align-items: center;
   gap: 10px;
-  overflow: hidden;
+  overflow:auto;
+  white-space: nowrap;
 }
 
 .district {
@@ -259,6 +260,14 @@ video {
   line-height: 16px; /* 133.333% */
 }
 
+.play_button_item {
+  display: flex;
+  padding: 5px 0px 3px 0px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
 .play_button {
   display: flex;
   width: 24px;
@@ -268,12 +277,13 @@ video {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
+  
+  border-radius: 7px;
 }
 
 .play_button_triangle {
   width: 7px;
   height: 7px;
-  transform: rotate(89.325deg);
   flex-shrink: 0;
 }
 
