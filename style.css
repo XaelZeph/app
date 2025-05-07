@@ -323,7 +323,7 @@ ul {
 
 .small_text_box {
   display: flex;
-  width: 410px;
+  align-self: stretch;
   height: 44px;
   padding: 16px 16px 0px 16px;
   align-items: center;
@@ -343,7 +343,7 @@ ul {
 
 .district_scroll {
   display: flex;
-  width: 410px;
+  align-self: stretch;
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
@@ -380,6 +380,15 @@ ul {
   width: 85px;
   height: 140px;
   background: url(<path-to-image>) lightgray 0px 18.41px / 100% 107.768% no-repeat;
+}
+
+.shopping_big {
+  display: flex;
+  width: 380px;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+  flex-wrap: wrap;
 }
 
 .recipe_1 {
