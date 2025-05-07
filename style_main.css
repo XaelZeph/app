@@ -23,7 +23,12 @@ video {
 }
 
 .header {
-  
+  display: flex;
+  width: 430px;
+  padding-bottom: 20px;
+  flex-direction: column;
+  align-items: center;
+  background: var(--party-rocking-in-the-house-tonight, linear-gradient(0deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.20) 100%), url(<path-to-image>) lightgray 50% / cover no-repeat);
 }
 
 .flex_container {
@@ -80,13 +85,87 @@ video {
   gap: 8px;
 }
 
-.search_bar_thing {
+.search_bar_container {
   display: flex;
   width: 410px;
   height: 51px;
   padding: 0px 8px;
   justify-content: space-between;
   align-items: center;
+}
+
+.flex_filter_icon {
+  display: flex;
+  width: 36px;
+  height: 35px;
+  padding: 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  
+  border-radius: 30px;
+  border: 1px solid #E0E0E0;
+  background: #F5F5F5;
+}
+
+.filter_icon_shrunk {
+  width: 23px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+.search_bar {
+  display: flex;
+  width: 314px;
+  height: 35px;
+  padding: 10px;
+  align-items: flex-start;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.profile_box {
+  display: flex;
+  width: 36px;
+  height: 35px;
+  padding: 4px 8px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-shrink: 0;
+  
+  border-radius: 30px;
+  border: 1px solid #E5E5E5;
+  background: #F5F5F5;
+}
+
+.small_text_box {
+  display: flex;
+  width: 410px;
+  height: 44px;
+  padding: 16px 16px 0px 16px;
+  align-items: center;
+  gap: 10px;
+}
+
+.small_text {
+  color: #FFFFFF;
+
+  /* Title V1 */
+  /*font-family: "Inria Serif";*/
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.district_holder {
+  display: flex;
+  width: 780px;
+  padding: 0px 17px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 .district {
@@ -129,3 +208,48 @@ video {
   font-weight: 500;
   line-height: normal;
 }
+
+.bottom_bar {
+  width: 430px;
+  height: 82px;
+  
+  position: absolute;
+  bottom: 210px;
+  
+  background: #F9EAD4;
+}
+
+.bottom_bar_content_box {
+  display: flex;
+  width: 430px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.bottom_bar_tabs {
+  display: flex;
+  width: 101px;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.items {
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1/1;
+}
+
+.play_button {
+  display: flex;
+  width: 24px;
+  height: 17px;
+  padding: 4px 6px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.
