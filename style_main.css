@@ -165,13 +165,26 @@ video {
   line-height: normal;
 }
 
+.district_scroll {
+  display: flex;
+  width: 410px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+
 .district_holder {
   display: flex;
   padding: 0px 17px;
   justify-content: center;
   align-items: center;
   gap: 10px;
-  overflow:auto;
+  overflow-x: auto;
+  overflow-y: hidden;
   white-space: nowrap;
 }
 
