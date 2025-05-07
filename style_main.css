@@ -38,7 +38,6 @@ video {
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  
   background: url(<path-to-image>) lightgray 50% / cover no-repeat, #011A31;
 }
 
@@ -123,6 +122,10 @@ video {
   align-items: flex-start;
   gap: 10px;
   flex-shrink: 0;
+  
+  border-radius: 29px;
+  border: 1px solid #E0E0E0;
+  background: #F5F5F5;
 }
 
 .profile_box {
@@ -137,6 +140,7 @@ video {
   border-radius: 30px;
   border: 1px solid #E5E5E5;
   background: #F5F5F5;
+  overflow: hidden;
 }
 
 .small_text_box {
@@ -241,6 +245,13 @@ video {
   aspect-ratio: 1/1;
 }
 
+.bottom_bar_text {
+  width: 7px;
+  height: 7px;
+  transform: rotate(89.325deg);
+  flex-shrink: 0;
+}
+
 .play_button {
   display: flex;
   width: 24px;
@@ -252,4 +263,18 @@ video {
   flex-shrink: 0;
 }
 
-.
+.play_button_triangle {
+  width: 7px;
+  height: 7px;
+  transform: rotate(89.325deg);
+  flex-shrink: 0;
+}
+
+.star {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1;
+}
