@@ -247,7 +247,8 @@ video {
   align-items: center;
 }
 
-.home_tab {
+home_tab,
+input {
   display: flex;
   width: 101px;
   flex-direction: column;
@@ -255,7 +256,8 @@ video {
   gap: 4px;
   flex-shrink: 0;
 }
-.live_tab {
+live_tab,
+input{
   display: flex;
   width: 101px;
   flex-direction: column;
@@ -263,7 +265,8 @@ video {
   gap: 4px;
   flex-shrink: 0;
 }
-.shopping_tab {
+shopping_tab,
+input{
   display: flex;
   width: 101px;
   flex-direction: column;
@@ -271,19 +274,14 @@ video {
   gap: 4px;
   flex-shrink: 0;
 }
-.favorite_tab {
+favorite_tab,
+input{
   display: flex;
   width: 101px;
   flex-direction: column;
   align-items: center;
   gap: 4px;
   flex-shrink: 0;
-}
-
-.icon {
-  width: 24px;
-  height: 24px;
-  aspect-ratio: 1/1;
 }
 
 .bottom_bar_text {
@@ -327,6 +325,7 @@ video {
   flex-shrink: 0;
   
   border-radius: 7px;
+  border: 1.5px solid var(--standard-grey, rgba(0, 0, 0, 0.40));
 }
 
 .star {
