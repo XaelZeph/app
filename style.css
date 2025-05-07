@@ -29,21 +29,13 @@ video {
 
 
 .tribute_name_holder {
-  display: flex;
-  /* add image here or smth ugh */
-  background: black;
-  background-image: url("https://i.pinimg.com/736x/60/69/8a/60698a8faeaa4152999b5714f288d568.jpg");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center center;
   
+  display: flex;
+  padding: 30px 16px;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
 
-
-  padding: 60px 0px 60px 0px;
-  align-items: flex-start;
-  align-content: flex-start;
-  gap: 13px 30px;
-  flex-wrap: wrap;
 }
 
 .tribute_name {
@@ -206,7 +198,7 @@ ul {
 
 .header {
   display: flex;
-  width: 430px;
+  align-self: stretch;
   padding-bottom: 20px;
   flex-direction: column;
   align-items: center;
@@ -215,7 +207,8 @@ ul {
 
 .flex_container {
   display: flex;
-  width: 430px;
+  
+  align-self: stretch;
   padding-bottom: 100px;
   flex-direction: column;
   align-items: center;
@@ -226,7 +219,7 @@ ul {
 
 .flex_header {
   display: flex;
-  width: 430px;
+  align-self: stretch;
   padding-bottom: 20px;
   flex-direction: column;
   align-items: center;
@@ -266,11 +259,12 @@ ul {
   align-items: center;
   gap: 8px;
   overflow: hidden;
+  align-self: stretch;
 }
 
 .search_bar_container {
   display: flex;
-  width: 410px;
+  align-self: stretch;
   height: 51px;
   padding: 0px 8px;
   justify-content: space-between;
