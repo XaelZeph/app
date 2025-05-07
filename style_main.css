@@ -38,7 +38,8 @@ video {
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  background: url(<path-to-image>) lightgray 50% / cover no-repeat, #011A31;
+  background: url('https://t3.ftcdn.net/jpg/02/87/35/70/360_F_287357045_Ib0oYOxhotdjOEHi0vkggpZTQCsz0r19.jpg') lightgray 50%, #011A31;
+  overflow: hidden;
 }
 
 .flex_header {
@@ -82,6 +83,7 @@ video {
   flex-direction: column;
   align-items: center;
   gap: 8px;
+  overflow: hidden;
 }
 
 .search_bar_container {
@@ -153,7 +155,7 @@ video {
 }
 
 .small_text {
-  color: #FFFFFF;
+  color: #000000;
 
   /* Title V1 */
   /*font-family: "Inria Serif";*/
@@ -165,11 +167,11 @@ video {
 
 .district_holder {
   display: flex;
-  width: 780px;
   padding: 0px 17px;
   justify-content: center;
   align-items: center;
   gap: 10px;
+  overflow: hidden;
 }
 
 .district {
@@ -181,6 +183,7 @@ video {
   
   border-radius: 20px;
   background: #EDEDED;
+  overflow: hidden;
 }
 
 .district_indiv {
