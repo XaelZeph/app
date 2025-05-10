@@ -415,6 +415,18 @@ ul {
   line-height: normal;
 }
 
+.event_scroller {
+  display: flex;
+  width: 410px;
+  height: 160px;
+  align-items: flex-start;
+  gap: 10px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+
 .bottom_bar {
   display: flex;
   align-self: stretch;
