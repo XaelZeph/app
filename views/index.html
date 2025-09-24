@@ -8,15 +8,15 @@
     <title>Live Recording of Tribute #</title>
 
     <!-- import the webpage's stylesheet -->
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="../styles/style.css" />
 
     <!-- import the webpage's javascript file -->
-    <script src="/script.js" defer></script>
+    <script src="../scripts/script.js" defer></script>
   </head>
-  <body>
+  <body style="max-width: 650px;">
     <!-- this is the start of content -->
     <div class="flex_container">
-      
+      <!-- this is the header (has a party image) + Home -->
       <div class="flex_header">
         <style>
           .flex_header {
@@ -31,6 +31,7 @@
           </div>
         </div>
       </div>
+      <!-- the search bar + filter + profile svg -->
       <div class="flex_body">
         <span class="search_bar_container">
           <span class="flex_filter_icon">
@@ -46,6 +47,15 @@
             </svg>
           </span>
           <span class="search_bar">
+
+            <span class="small_text">
+              <style>
+                .small_text {
+                  color: #6e6e6e;
+                }
+              </style>
+              Search Bar
+            </span>
           </span>
           <span class="profile_box">
             <svg xmlns="http://www.w3.org/2000/svg" width="26" height="31" viewbox="0 0 26 31" fill="none">
@@ -59,37 +69,65 @@
             Districts
           </span>
         </span>
+        <!-- the districts scrolling -->
         <div class="district_scroll">
+          <!-- actually the districts (the thing above allows it to scroll) -->
           <span class="district_holder">
+          <!-- disctrict 1 -->
           <div class="district">
-            <div class="district_indiv">
-            </div>
-            <div class="district_indiv">
-            </div>
+            <district_indiv style="background: url(../images/KatnissD13Portrait.jpg) no-repeat center center; background-size: 100px 100px; ">
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
           </div>
+          <!-- disctrict 2 -->
           <div class="district">
-            <div class="district_indiv">
-            </div>
-            <div class="district_indiv">
-            </div>
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
           </div>
+          <!-- disctrict 3 -->
           <div class="district">
-            <div class="district_indiv">
-            </div>
-            <div class="district_indiv">
-            </div>
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
           </div>
+          <!-- disctrict 4 -->
           <div class="district">
-            <div class="district_indiv">
-            </div>
-            <div class="district_indiv">
-            </div>
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
           </div>
+          <!-- disctrict 5 -->
           <div class="district">
-            <div class="district_indiv">
-            </div>
-            <div class="district_indiv">
-            </div>
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
+          </div>
+          <!-- disctrict 6 -->
+          <div class="district">
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
+          </div>
+          <!-- disctrict 7 -->
+          <div class="district">
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
+          </div>
+          <!-- disctrict 8 -->
+          <div class="district">
+            <district_indiv>
+            </district_indiv>
+            <district_indiv>
+            </district_indiv>
           </div>
           </span>
         </div>
@@ -126,17 +164,21 @@
           </div>
         </div>
         <div class = "event_scroller">
-          <div class="recipe_1">
+          <event>
             <div class="text_in_recipe">
               wwfewoijfoewwijfwowijfeowewoiefjwojfoewfjfoiewfjojfoiew
             </div>
-          </div>
-          <div class="recipe_1">
+          </event>
+          <event>
             <div class="text_in_recipe">
-              wwfewoijfoewwijwoejfwoiwoifejewoojffewfwojfoiew
+              wwfewoijfoewwijfwowijfeowewoiefjwojfoewfjfoiewfjojfoiew
             </div>
-          </div>
-          
+          </event>
+          <event>
+            <div class="text_in_recipe">
+              wwfewoijfoewwijfwowijfeowewoiefjwojfoewfjfoiewfjojfoiew
+            </div>
+          </event>
         </div>
         
       </div>

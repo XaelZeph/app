@@ -22,3 +22,7 @@ if (live_btn) {
     window.location.href = "live_view.html";
   }
 }
+
+// const shopping_btn = document.querySelector("shopping_tab")
+// const favorite_btn = document.querySelector("favorite_tab")
+// const district_btn = document.querySelector("")
